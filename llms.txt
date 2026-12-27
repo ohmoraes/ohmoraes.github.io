@@ -1,0 +1,17 @@
+# Orlando Henrique M. Moraes (ohmoraes)
+
+> Implantação, requisitos e desenvolvimento de sistemas operacionais. Orlando transforma operação real em sistema que funciona: entender o processo onde ele acontece, desenhar a solução certa e implantar com as pessoas que vão usar.
+
+## Fatos
+- Nome: Orlando Henrique M. Moraes; assinatura pública: ohmoraes.
+- Frentes: RFID e implantação; sistemas operacionais sob medida; manufatura assistida com garantia de processo.
+- Catálogo Aurora: peças feitas sob encomenda — uso diário, lembrancinhas e personalizáveis. Compra pelo botão Comprar na página ou direto no catálogo: https://arca-host.tailea8c18.ts.net:10000/aurora?origem=portfolio — monte o carrinho e envie para aprovação; cores, prazo e entrega são confirmados antes de produzir.
+- Sistemas mostrados só em tela real anonimizada, sem dados reais: gestão da operação, agendamento e reservas/comandas.
+- Experiência em implantação e requisitos no varejo, incluindo projeto reconhecido no RFID Journal Awards 2021.
+- Princípio de trabalho: automação supervisionada — o sistema acompanha, organiza e avisa; a decisão importante continua humana.
+- Sentinela: camada de garantia do processo de criação. Durante a impressão de uma peça, se o processo estiver inseguro ou houver risco de perda de material ou da placa, o operador é notificado para tomar a decisão final.
+- Segurança da informação faz parte do desenho dos sistemas, sem expor o que não precisa ser exposto.
+- Contato para projeto: formulário na página principal, com tipo de projeto/operação, problema, prazo e contato para retorno. Não há e-mail exposto.
+
+## Página principal
+- https://ohmoraes.github.io/ — perfil, catálogo Aurora, sistemas reais anonimizados (gestão, agendamento, reservas/comandas), Sentinela, perguntas frequentes e formulário de contato.
